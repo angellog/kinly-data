@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-04T05:43:18.325Z",
-  "repos": 6849,
+  "exported_at": "2026-12-05T05:43:11.936Z",
+  "repos": 6880,
   "shards": [
     "0",
     "1",
@@ -40,18 +40,18 @@
     "z"
   ],
   "stats": {
-    "repos": 6849,
-    "enriched": 6828,
-    "summarized": 6177,
-    "appearances": 67325,
+    "repos": 6880,
+    "enriched": 6859,
+    "summarized": 6191,
+    "appearances": 67599,
     "first_list_date": "2025-04-01",
-    "last_list_date": "2026-12-04",
-    "snapshots": 631,
+    "last_list_date": "2026-12-05",
+    "snapshots": 633,
     "user_stars": 258,
     "shortlist": 3,
     "ratings": 0,
-    "reports": 48,
+    "reports": 49,
     "resources": 2,
-    "scores": 6849
+    "scores": 6880
   }
 }
