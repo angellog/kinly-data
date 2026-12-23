@@ -87,6 +87,7 @@
     "ollama": 0.069,
     "open-source": 0.241,
     "openai": 0.207,
+    "openrouter": 0.034,
     "voice-assistant": 0.052,
     "ios": 0.086,
     "swift": 0.069,
@@ -156,6 +157,7 @@
     "llama-cpp": 0.069,
     "local-ai": 0.052,
     "offline-ai": 0.034,
+    "tool-calling": 0.034,
     "vision-language-model": 0.034,
     "whisper-cpp": 0.034,
     "awesome-list": 0.069,
@@ -252,6 +254,8 @@
     "free": 0.052,
     "marketing-automation": 0.052,
     "ai-marketing": 0.034,
+    "free-api": 0.034,
+    "openai-compatible": 0.034,
     "speech": 0.034,
     "speech-to-text": 0.069,
     "content-creation": 0.052,
@@ -281,7 +285,7 @@
     "hermes-agent": 0.034,
     "local-first": 0.052,
     "prototyping": 0.034,
-    "ai-tools": 0.121,
+    "ai-tools": 0.138,
     "penetration-testing": 0.052,
     "security-tools": 0.052,
     "mysql": 0.034,
@@ -343,8 +347,8 @@
     "web-scraping-python": 0.034,
     "web-crawling": 0.034,
     "memory": 0.052,
+    "ai-governance": 0.034,
     "aiagents": 0.034,
-    "gpt-4": 0.034,
     "seedance2": 0.034,
     "video-editor": 0.034,
     "architecture": 0.034,
@@ -366,5 +370,5 @@
     "opencode": 0.034
   },
   "business_context": "Angelo (GitHub angellog) is a solo builder. He runs Vantik Systems, an AI transformation advisory selling to US/Canada mid-market decision-makers with an East-Africa SME secondary market, publishing Instagram carousels and reels and operating a Paperclip multi-agent company. He also runs FeetBit, a sneaker retail brand in Uganda selling through Instagram and WhatsApp. He builds content pipelines (carousels, reels, voice, video), Instagram automation, Telegram agents, and small SaaS tools, mostly in TypeScript and Python with Claude Code.",
-  "generated_at": "2026-12-22T05:40:05.903Z"
+  "generated_at": "2026-12-23T05:40:12.935Z"
 }
