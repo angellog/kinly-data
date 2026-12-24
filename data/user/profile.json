@@ -92,11 +92,11 @@
     "ios": 0.086,
     "swift": 0.069,
     "ai": 1,
-    "ai-agents": 0.776,
+    "ai-agents": 0.793,
     "automation": 0.155,
     "claude-code": 0.983,
     "cli": 0.293,
-    "codex": 0.379,
+    "codex": 0.397,
     "coding-agents": 0.034,
     "gemini-cli": 0.034,
     "grok": 0.052,
@@ -300,7 +300,7 @@
     "multi-agent": 0.086,
     "multimodal": 0.052,
     "anti-slop": 0.034,
-    "design": 0.034,
+    "design": 0.052,
     "awesome": 0.034,
     "awesome-lists": 0.052,
     "clawdbot": 0.034,
@@ -356,7 +356,7 @@
     "graphql": 0.052,
     "postgres": 0.034,
     "postgresql": 0.034,
-    "shadcn-ui": 0.034,
+    "shadcn-ui": 0.052,
     "cursor-ai": 0.034,
     "windsurf-ai": 0.034,
     "langgraph": 0.034,
@@ -370,5 +370,5 @@
     "opencode": 0.034
   },
   "business_context": "Angelo (GitHub angellog) is a solo builder. He runs Vantik Systems, an AI transformation advisory selling to US/Canada mid-market decision-makers with an East-Africa SME secondary market, publishing Instagram carousels and reels and operating a Paperclip multi-agent company. He also runs FeetBit, a sneaker retail brand in Uganda selling through Instagram and WhatsApp. He builds content pipelines (carousels, reels, voice, video), Instagram automation, Telegram agents, and small SaaS tools, mostly in TypeScript and Python with Claude Code.",
-  "generated_at": "2026-12-23T05:40:12.935Z"
+  "generated_at": "2026-12-24T05:40:22.995Z"
 }
