@@ -73,6 +73,8 @@
     "paperclip": 2
   },
   "star_topics": {
+    "raspberry-pi": 0.034,
+    "self-hosted": 0.207,
     "ai-agent": 0.241,
     "anthropic": 0.241,
     "chatgpt": 0.207,
@@ -105,7 +107,6 @@
     "tokens": 0.034,
     "golang": 0.069,
     "helpdesk": 0.034,
-    "self-hosted": 0.19,
     "crm": 0.034,
     "mcp-server": 0.224,
     "nextjs": 0.172,
@@ -370,5 +371,5 @@
     "opencode": 0.034
   },
   "business_context": "Angelo (GitHub angellog) is a solo builder. He runs Vantik Systems, an AI transformation advisory selling to US/Canada mid-market decision-makers with an East-Africa SME secondary market, publishing Instagram carousels and reels and operating a Paperclip multi-agent company. He also runs FeetBit, a sneaker retail brand in Uganda selling through Instagram and WhatsApp. He builds content pipelines (carousels, reels, voice, video), Instagram automation, Telegram agents, and small SaaS tools, mostly in TypeScript and Python with Claude Code.",
-  "generated_at": "2026-12-24T05:40:22.995Z"
+  "generated_at": "2026-12-25T05:40:15.933Z"
 }
