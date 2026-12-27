@@ -73,6 +73,13 @@
     "paperclip": 2
   },
   "star_topics": {
+    "3d": 0.052,
+    "agent-skill": 0.034,
+    "claude-code": 1,
+    "landing-page": 0.069,
+    "scroll-animation": 0.034,
+    "scrollytelling": 0.034,
+    "web-design": 0.052,
     "raspberry-pi": 0.034,
     "self-hosted": 0.207,
     "ai-agent": 0.241,
@@ -96,7 +103,6 @@
     "ai": 1,
     "ai-agents": 0.793,
     "automation": 0.155,
-    "claude-code": 0.983,
     "cli": 0.293,
     "codex": 0.397,
     "coding-agents": 0.034,
@@ -114,7 +120,6 @@
     "supabase": 0.034,
     "typescript": 0.414,
     "whatsapp": 0.052,
-    "3d": 0.034,
     "cad": 0.034,
     "step": 0.034,
     "agent-skills": 0.569,
@@ -220,7 +225,6 @@
     "dsh-plugin": 0.086,
     "html": 0.034,
     "java": 0.034,
-    "security": 0.069,
     "code-search": 0.034,
     "developer-tools": 0.224,
     "terminal": 0.069,
@@ -269,8 +273,6 @@
     "accessibility": 0.034,
     "design-system": 0.034,
     "frontend": 0.034,
-    "landing-page": 0.052,
-    "web-design": 0.034,
     "ai-video-generator": 0.034,
     "youtube-shorts": 0.034,
     "machine-learning": 0.052,
@@ -316,6 +318,7 @@
     "ethical-hacking": 0.034,
     "offensive-security": 0.034,
     "pentesting-tools": 0.034,
+    "security": 0.052,
     "security-automation": 0.034,
     "antigravity": 0.052,
     "mlx": 0.034,
@@ -371,5 +374,5 @@
     "opencode": 0.034
   },
   "business_context": "Angelo (GitHub angellog) is a solo builder. He runs Vantik Systems, an AI transformation advisory selling to US/Canada mid-market decision-makers with an East-Africa SME secondary market, publishing Instagram carousels and reels and operating a Paperclip multi-agent company. He also runs FeetBit, a sneaker retail brand in Uganda selling through Instagram and WhatsApp. He builds content pipelines (carousels, reels, voice, video), Instagram automation, Telegram agents, and small SaaS tools, mostly in TypeScript and Python with Claude Code.",
-  "generated_at": "2026-12-26T05:40:23.775Z"
+  "generated_at": "2026-12-27T05:40:10.985Z"
 }
